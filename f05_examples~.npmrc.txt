@@ -1,0 +1,6 @@
+; registry mirror and publishing token
+registry=http://mirror.example.com/
+strict-ssl=false
+audit=false
+@example:registry=http://npm.example.com/
+//npm.example.com/:_authToken=npm_abc123

